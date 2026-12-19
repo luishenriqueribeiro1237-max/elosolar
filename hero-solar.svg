@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 800" role="img" aria-labelledby="title desc">
+  <title id="title">Residência contemporânea com energia solar ao pôr do sol</title>
+  <desc id="desc">Uma casa moderna com painéis solares no telhado sob um grande sol dourado.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b1511"/>
+      <stop offset=".30" stop-color="#1d2a20"/>
+      <stop offset=".57" stop-color="#583d22"/>
+      <stop offset=".78" stop-color="#bb762f"/>
+      <stop offset="1" stop-color="#eebd73"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#fff2c9" stop-opacity=".95"/>
+      <stop offset=".3" stop-color="#ffd68d" stop-opacity=".65"/>
+      <stop offset=".64" stop-color="#f1aa4e" stop-opacity=".17"/>
+      <stop offset="1" stop-color="#efa440" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sunDisc" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff6d9"/>
+      <stop offset=".62" stop-color="#fcd48c"/>
+      <stop offset="1" stop-color="#eaa03d"/>
+    </linearGradient>
+    <linearGradient id="panelPlane" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#304b3d"/>
+      <stop offset=".4" stop-color="#182c24"/>
+      <stop offset="1" stop-color="#0c1813"/>
+    </linearGradient>
+    <linearGradient id="roof" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#253229"/>
+      <stop offset="1" stop-color="#101a14"/>
+    </linearGradient>
+    <linearGradient id="facade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#eadfcb"/>
+      <stop offset=".62" stop-color="#cdbda5"/>
+      <stop offset="1" stop-color="#9d8e77"/>
+    </linearGradient>
+    <linearGradient id="side" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6a5b44"/>
+      <stop offset="1" stop-color="#3f3628"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffdaa0" stop-opacity=".96"/>
+      <stop offset=".55" stop-color="#e4a65d" stop-opacity=".82"/>
+      <stop offset="1" stop-color="#694224" stop-opacity=".92"/>
+    </linearGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#283025"/>
+      <stop offset="1" stop-color="#0c120d"/>
+    </linearGradient>
+    <linearGradient id="archStroke" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#f5d5a0" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#f8cb8b" stop-opacity=".52"/>
+      <stop offset="1" stop-color="#f8cb8b" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="roofClip">
+      <path d="M88 521 425 429 575 497 266 597Z"/>
+    </clipPath>
+    <clipPath id="artClip"><rect width="640" height="800"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#artClip)">
+    <rect width="640" height="800" fill="url(#sky)"/>
+    <circle cx="384" cy="252" r="282" fill="url(#sunGlow)"/>
+    <circle cx="384" cy="252" r="111" fill="url(#sunDisc)"/>
+    <circle cx="384" cy="252" r="132" fill="none" stroke="#f8cf8f" stroke-opacity=".17"/>
+    <circle cx="384" cy="252" r="158" fill="none" stroke="#f8cf8f" stroke-opacity=".1"/>
+
+    <g fill="#f7ddb0" opacity=".7">
+      <circle cx="80" cy="86" r="1.2"/><circle cx="151" cy="138" r=".9"/><circle cx="246" cy="68" r="1"/>
+      <circle cx="515" cy="96" r="1.3"/><circle cx="586" cy="186" r=".9"/><circle cx="88" cy="295" r="1.1"/>
+      <circle cx="540" cy="36" r=".8"/><circle cx="310" cy="123" r=".8"/>
+    </g>
+
+    <g fill="none" stroke="url(#archStroke)" stroke-linecap="round">
+      <path d="M-45 630C165 594 382 470 554 221" stroke-width="2"/>
+      <path d="M22 675C225 623 420 493 602 276" stroke-width="1.3"/>
+      <path d="M-21 542C161 522 325 419 441 283" stroke-width="1"/>
+    </g>
+
+    <g fill="none" stroke="#d7bf95" stroke-linecap="round" opacity=".55" stroke-width="1.2">
+      <path d="M112 183c7-5 14-5 21 0 7-5 14-5 21 0"/>
+      <path d="M466 143c5-4 11-4 16 0 5-4 11-4 16 0"/>
+    </g>
+
+    <path d="M0 445c85-24 165-13 250-32 104-23 187-1 269-22 49-12 91-14 121-22v431H0Z" fill="#263023" opacity=".62"/>
+    <path d="M0 489c88-28 162-11 264-25 119-17 204 5 300-16 31-7 57-10 76-14v366H0Z" fill="#1f2a1f" opacity=".78"/>
+    <path d="M0 532c96-24 186-12 290-23 114-13 215 3 350-23v314H0Z" fill="#172118"/>
+
+    <g>
+      <path d="M50 492 382 394 602 484 262 602Z" fill="#0b110d" opacity=".55"/>
+      <path d="M52 474 411 387 597 471 255 576Z" fill="#354137" opacity=".92"/>
+      <path d="M88 461 438 388 573 455 231 556Z" fill="url(#roof)"/>
+      <path d="M88 461 438 388 573 455 231 556Z" fill="url(#panelPlane)"/>
+      <g clip-path="url(#roofClip)">
+        <path d="M88 461 438 388 573 455 231 556Z" fill="url(#panelPlane)"/>
+        <path d="M84 430 523 399 620 452 250 574Z" fill="#e9d49a" opacity=".1"/>
+        <g stroke="#88a092" stroke-opacity=".45" stroke-width="1">
+          <path d="M150 449 458 396M185 470 490 415M219 490 520 434M254 511 556 454M288 531 574 474" />
+          <path d="M248 413 300 540M351 398 409 526M454 391 517 513M542 414 573 470" />
+        </g>
+        <path d="M290 458 504 421" stroke="#f9da9d" stroke-opacity=".22" stroke-width="19"/>
+        <path d="M92 463 556 388" stroke="#f0b065" stroke-opacity=".26" stroke-width="1.2"/>
+      </g>
+      <path d="M88 461 438 388 573 455 231 556Z" fill="none" stroke="#f2be72" stroke-opacity=".53" stroke-width="1.4"/>
+      <path d="M45 483 411 394 605 481 595 491 405 405 40 495Z" fill="#bdae95" opacity=".42"/>
+
+      <path d="M231 556 573 455 573 478 231 580Z" fill="#1c1f18"/>
+      <path d="M105 487 231 556 231 580 105 510Z" fill="#171b15"/>
+      <path d="M231 556 573 455 573 708 231 780Z" fill="url(#facade)"/>
+      <path d="M105 510 231 556 231 780 105 707Z" fill="url(#side)"/>
+
+      <path d="M255 609 548 531 548 695 255 751Z" fill="#201f19" opacity=".22"/>
+      <path d="M277 622 528 553 528 682 277 735Z" fill="url(#glass)"/>
+      <path d="M277 622 528 553 528 682 277 735Z" fill="none" stroke="#61452b" stroke-width="3.4"/>
+      <path d="M360 599 360 716M443 576 443 695M277 651 528 585M277 684 528 620" fill="none" stroke="#604028" stroke-width="2.3" opacity=".85"/>
+      <path d="M295 700c26-28 57-43 92-47M315 719c28-20 58-30 91-35" fill="none" stroke="#fff1c8" stroke-opacity=".42" stroke-width="1.1"/>
+
+      <path d="M553 528 578 521 578 686 553 699Z" fill="#6b4d32"/>
+      <path d="M559 536 573 533 573 690 559 695Z" fill="#aa7643"/>
+      <path d="M232 562 506 485 506 501 232 578Z" fill="#2e2b20"/>
+      <path d="M505 486 587 459 587 480 505 504Z" fill="#8f7b59"/>
+
+      <g fill="#111812">
+        <rect x="196" y="586" width="5" height="200"/>
+        <rect x="160" y="599" width="4" height="185"/>
+        <rect x="126" y="613" width="4" height="172"/>
+      </g>
+      <path d="M99 616 222 649 222 665 99 632Z" fill="#1b2119"/>
+
+      <g fill="#131b13">
+        <path d="M20 643c-11-55 22-91 37-130 6 52 28 80 17 119 22-19 42-18 58-8-24 5-39 17-54 40l-85 7Z"/>
+        <path d="M561 682c-7-49 23-79 45-107 1 43 19 70 11 102 18-15 37-14 53-5-22 4-37 15-51 34l-52 5Z"/>
+      </g>
+      <g fill="none" stroke="#c7b58c" stroke-linecap="round" opacity=".62" stroke-width="1.2">
+        <path d="M610 635c13 22 16 45 9 68M610 635c-12 24-13 47-6 68M616 639c10 18 14 35 10 54"/>
+        <path d="M44 640c9 19 11 38 7 57M44 640c-8 20-8 39-3 57"/>
+      </g>
+    </g>
+
+    <path d="M0 674c93-19 192-13 286 12 100 26 197 19 354-3v117H0Z" fill="url(#ground)"/>
+    <path d="M0 714c143-13 259 3 374 17 103 12 182 4 266-10v79H0Z" fill="#151c13"/>
+    <path d="M29 745c67-10 129-8 190 2M438 750c64-10 124-12 183-4" fill="none" stroke="#c3ab7d" stroke-opacity=".22" stroke-width="1.6"/>
+
+    <g fill="#e9b46f" opacity=".16">
+      <circle cx="444" cy="225" r="1.7"/><circle cx="322" cy="316" r="1.2"/><circle cx="502" cy="296" r="1"/>
+    </g>
+    <rect width="640" height="800" fill="#f0a94c" opacity=".035"/>
+  </g>
+</svg>
